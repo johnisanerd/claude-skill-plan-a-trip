@@ -1,0 +1,31 @@
+{
+  "name": "claude-skill-plan-a-trip",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Plan an entire trip: flights, hotels, and logistics in one itinerary with a total-cost table, powered by the Apify Google Flights and Google Hotels Actors.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-plan-a-trip",
+      "source": "./apify-plan-a-trip",
+      "skills": "./",
+      "description": "Plan an entire trip: flights, hotels, and logistics in one itinerary with a total-cost table, powered by the Apify Google Flights and Google Hotels Actors.",
+      "keywords": [
+        "apify",
+        "trip-planning",
+        "travel",
+        "flights",
+        "hotels",
+        "itinerary",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
