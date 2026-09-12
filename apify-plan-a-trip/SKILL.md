@@ -6,6 +6,7 @@ author_url: https://github.com/johnisanerd
 license: MIT
 metadata:
   version: "1.0"
+  keywords: "plan a trip, trip planner, flights and hotels, itinerary, event trip, travel budget, drive time planning, trip planning, google flights, google hotels, apify"
 ---
 
 # Plan a Trip: flights, hotels, and logistics into one itinerary
