@@ -12,7 +12,6 @@ This skill orchestrates two Actors plus web search. Read this after `SKILL.md` t
 
 | User intent | Actor ID | Notes |
 |-------------|----------|-------|
-| Destination discovery before dates are fixed | `johnvc/google-travel-explore-api` | Find where to go, then anchor and plan. |
 | Restaurants and attractions at a stop | `johnvc/google-local-api` | Feed a base city or a property's coordinates into local search. |
 
 ## How to extend
