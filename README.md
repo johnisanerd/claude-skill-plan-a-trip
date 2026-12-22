@@ -1,6 +1,6 @@
 # claude-skill-plan-a-trip
 
-A [Claude and agent skill](https://agentskills.io/specification) that plans an entire trip end to end: it verifies the anchor event date, prices flights, reasons about drive times and where to sleep each night, prices lodging at each stop, catches sold-out towns and re-bases them, and produces an itinerary with a total-cost table. Powered by the [Google Flights Data Scraper](https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search?fpr=9n7kx3&fp_sid=skillrepo) and [Google Hotels Search Scraper](https://apify.com/johnvc/google-hotels-search-scraper?fpr=9n7kx3&fp_sid=skillrepo) on Apify. Installs in Claude Code, Cursor, and other skills-compatible agents.
+A [Claude and agent skill](https://agentskills.io/specification) that plans an entire trip end to end: it verifies the anchor event date, prices flights, reasons about drive times and where to sleep each night, prices lodging at each stop, catches sold-out towns and re-bases them, and produces an itinerary with a total-cost table. Powered by the [Google Flights Data Scraper](https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search) and [Google Hotels Search Scraper](https://apify.com/johnvc/google-hotels-search-scraper) on Apify. Installs in Claude Code, Cursor, and other skills-compatible agents.
 
 ## What it does
 
@@ -16,5 +16,5 @@ The skill lives in the `apify-plan-a-trip/` folder.
 
 ## Powered by
 
-- Actors: [Google Flights Data Scraper](https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search?fpr=9n7kx3&fp_sid=skillrepo) and [Google Hotels Search Scraper](https://apify.com/johnvc/google-hotels-search-scraper?fpr=9n7kx3&fp_sid=skillrepo)
+- Actors: [Google Flights Data Scraper](https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search) and [Google Hotels Search Scraper](https://apify.com/johnvc/google-hotels-search-scraper)
 - Companion skills: [claude-skill-plan-hotel-stays](https://github.com/johnisanerd/claude-skill-plan-hotel-stays), [claude-skill-plan-flights](https://github.com/johnisanerd/claude-skill-plan-flights)
