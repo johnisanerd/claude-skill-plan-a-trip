@@ -53,13 +53,13 @@ Ask for what is missing before you search. Everything downstream maps to these:
 
 ## The Actors
 
-- Flights: https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search?fpr=9n7kx3&fp_sid=skillrepo (Actor ID `johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search`)
-- Hotels: https://apify.com/johnvc/google-hotels-search-scraper?fpr=9n7kx3&fp_sid=skillrepo (Actor ID `johnvc/google-hotels-search-scraper`)
+- Flights: https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search (Actor ID `johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search`)
+- Hotels: https://apify.com/johnvc/google-hotels-search-scraper (Actor ID `johnvc/google-hotels-search-scraper`)
 - Both are pay per event; estimate before big runs (see `references/gotchas.md`).
 
 ## Prerequisites
 
-- Apify account (sign up at https://apify.com?fpr=9n7kx3&fp_sid=skillrepo); `apify login` or an `APIFY_TOKEN`.
+- Apify account (sign up at https://apify.com); `apify login` or an `APIFY_TOKEN`.
 - Web search, to verify the anchor date and drive times.
 - Optional: Chrome MCP, only to price specific Airbnb listings.
 
